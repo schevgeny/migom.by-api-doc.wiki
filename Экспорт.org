@@ -1,0 +1,85 @@
+* Экспорт
+Получение текущих предложений продавца
+** GET /export/price
+*** Опциональные параметры
+
+|Параметр|Тип|Описание|
+|cat|Int(11)|id категории|
+|dev|Int(11)|id товара|
+|mfr|String(255)|фильтр по брэнду товара|
+
+*** Исходящие параметры - системные
+
+|Параметр|Тип|Описание|
+|position_id|Int(11)|id предложения|
+|device_id|Int(11)|id товара|
+|device_name|String(255)|название товара|
+|vendor|String(255)|название бренда|
+|category_id|Int(11)|id категории|
+|category_name|String(255)|название категории|
+
+*** Исходящие параметры - продавца
+
+|Параметр|Тип|Описание|
+|model|String(255)|название|
+|price|double(16)|цена|
+|currency|String(5)|id категории|
+|comment|String(255)|описание|
+|producer|String(255)|Изготовитель|
+|importer|String(255)|Импортер|
+|serviceCenters|IString(255)|Сервисные центры|
+|warranty|Int(1)|гарантия|
+|delivery_day|Int(2)|доставка ---|
+|delivery_m|Int(2)|---|
+|delivery_rb|Int(2)|доставка по РБ|
+|is_cashless|Int(1)|безнал|
+|is_credit|Int(1)|кредит|
+|is_installments|Int(1)|рассрочка|
+
+*** Пример элемента выгрузки
+#+BEGIN_EXAMPLE
+ ["sys"]=>
+    array(5) {
+      ["position_id"]=>
+      string(9) "618964390"
+      ["device_id"]=>
+      string(5) "72437"
+      ["device_name"]=>
+      string(18) "Nokia 6303 Classic"
+      ["category_id"]=>
+      string(4) "3146"
+      ["category_name"]=>
+      string(35) "Мобильные телефоны"
+    }
+    ["shop"]=>
+    array(14) {
+      ["model"]=>
+      string(20) "nokia 6303 i classic"
+      ["price"]=>
+      string(5) "27.00"
+      ["currency"]=>
+      string(3) "usd"
+      ["comment"]=>
+      string(0) ""
+      ["producer"]=>
+      string(0) ""
+      ["importer"]=>
+      string(0) ""
+      ["serviceCenters"]=>
+      string(0) ""
+      ["warranty"]=>
+      string(0) ""
+      ["delivery_day"]=>
+      string(1) "0"
+      ["delivery_m"]=>
+      string(1) "0"
+      ["delivery_rb"]=>
+      string(1) "0"
+      ["is_cashless"]=>
+      string(1) "0"
+      ["is_credit"]=>
+      string(1) "0"
+      ["is_installments"]=>
+      string(1) "0"
+    }
+#+END_EXAMPLE
