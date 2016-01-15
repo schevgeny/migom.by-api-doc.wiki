@@ -22,7 +22,7 @@
 |Параметр|Тип|Описание|
 |model|String(255)|название|
 |price|double(16)|цена|
-|currency|String(5)|id категории|
+|currency|String(5)|валюта|
 |comment|String(255)|описание|
 |producer|String(255)|Изготовитель|
 |importer|String(255)|Импортер|
