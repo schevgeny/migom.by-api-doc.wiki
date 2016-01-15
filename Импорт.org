@@ -6,15 +6,15 @@
 |product_id|Int(11)|id продукта|
 |model|String(255)|название|
 |price|double(16)|цена|
+|producer|String(255)|Изготовитель|
+|importer|String(255)|Импортер|
+|serviceCenters|IString(255)|Сервисные центры|
 
 *** Дополнительные параметры
 
 |Параметр|Тип|Описание|
 |currency|String(5)|валюта|
 |comment|String(255)|описание|
-|producer|String(255)|Изготовитель|
-|importer|String(255)|Импортер|
-|serviceCenters|IString(255)|Сервисные центры|
 |warranty|Int(1)|гарантия|
 |delivery_day|Int(2)|доставка ---|
 |delivery_m|Int(2)|---|
