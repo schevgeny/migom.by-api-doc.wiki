@@ -1,0 +1,24 @@
+* POST import/position/
+
+*** Обязательные параметры
+
+|Параметр|Тип|Описание|
+|product_id|Int(11)|id продукта|
+|model|String(255)|название|
+|price|double(16)|цена|
+
+*** Параметры
+
+|Параметр|Тип|Описание|
+|currency|String(5)|валюта|
+|comment|String(255)|описание|
+|producer|String(255)|Изготовитель|
+|importer|String(255)|Импортер|
+|serviceCenters|IString(255)|Сервисные центры|
+|warranty|Int(1)|гарантия|
+|delivery_day|Int(2)|доставка ---|
+|delivery_m|Int(2)|---|
+|delivery_rb|Int(2)|доставка по РБ|
+|is_cashless|Int(1)|безнал|
+|is_credit|Int(1)|кредит|
+|is_installments|Int(1)|рассрочка|
