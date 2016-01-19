@@ -27,13 +27,15 @@
 |producer|String(255)|Изготовитель|
 |importer|String(255)|Импортер|
 |serviceCenters|IString(255)|Сервисные центры|
-|warranty|Int(1)|гарантия|
+|warranty|Int(3)|гарантия, количество месяцев|
+|term_use|Int(3)|Срок службы в месяцах|
 |delivery_day|Int(2)|доставка ---|
 |delivery_m|Int(2)|---|
 |delivery_rb|Int(2)|доставка по РБ|
 |is_cashless|Int(1)|безнал|
 |is_credit|Int(1)|кредит|
 |is_installments|Int(1)|рассрочка|
+|wh_state|Int(1)|Наличие:1-в наличии, 3-отсутствует|
 
 *** Пример элемента выгрузки
 #+BEGIN_EXAMPLE
